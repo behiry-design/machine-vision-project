@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "val_frac": 0.2,
+  "n_train": 2944,
+  "n_val": 736,
+  "n_test": 3669,
+  "n_classes": 37,
+  "source": "official trainval.txt -> TRAIN/VAL (stratified by breed); official test.txt -> TEST"
+}
