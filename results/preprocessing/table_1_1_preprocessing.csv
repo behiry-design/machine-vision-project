@@ -1,0 +1,17 @@
+stage,config,size,filter,filter_param,contrast,normalize,n_features,val_acc,resize_ms,preprocess_ms,features_ms,total_ms_per_image,chosen_in_stage
+baseline,size128,128,none,,none,none,616,0.0815,1.67,0.005,9.0,10.675,True
+resize,size128,128,none,,none,none,616,0.0815,1.67,0.005,9.0,10.675,False
+resize,size96,96,none,,none,none,364,0.0951,2.12,0.003,4.577,6.7,False
+resize,size64,64,none,,none,none,184,0.1087,1.96,0.003,2.794,4.757,True
+filter,size64,64,none,,none,none,184,0.1087,1.96,0.003,2.794,4.757,False
+filter,size64|mean3,64,mean,3,none,none,184,0.1033,1.96,2.096,2.451,6.507,False
+filter,size64|mean5,64,mean,5,none,none,184,0.0992,1.96,4.022,2.605,8.587,False
+filter,size64|gauss_s1,64,gaussian,1.0,none,none,184,0.1101,1.96,4.078,1.69,7.728,True
+filter,size64|median3,64,median,3,none,none,184,0.1019,1.96,2.636,2.66,7.256,False
+filter,size64|median5,64,median,5,none,none,184,0.1005,1.96,6.996,2.942,11.898,False
+contrast,size64|gauss_s1,64,gaussian,1.0,none,none,184,0.1101,1.96,4.078,1.69,7.728,False
+contrast,size64|gauss_s1|histeq,64,gaussian,1.0,histeq,none,184,0.1101,1.96,9.325,2.692,13.977,False
+contrast,size64|gauss_s1|stretch,64,gaussian,1.0,stretch,none,184,0.1141,1.96,5.29,2.106,9.356,True
+normalize,size64|gauss_s1|stretch,64,gaussian,1.0,stretch,none,184,0.1141,1.96,5.29,2.106,9.356,False
+normalize,size64|gauss_s1|stretch|zscore,64,gaussian,1.0,stretch,zscore,184,0.1155,1.96,6.059,2.284,10.303,True
+normalize,size64|gauss_s1|stretch|zscore_channel,64,gaussian,1.0,stretch,zscore_channel,184,0.0992,1.96,7.006,2.548,11.514,False

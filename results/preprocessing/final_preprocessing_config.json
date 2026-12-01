@@ -1,0 +1,22 @@
+{
+  "config": {
+    "size": 64,
+    "filter": "gaussian",
+    "filter_k": 3,
+    "sigma": 1.0,
+    "contrast": "stretch",
+    "stretch_low": 2.0,
+    "stretch_high": 98.0,
+    "normalize": "zscore"
+  },
+  "name": "size64|gauss_s1|stretch|zscore",
+  "pipeline_order": "resize -> filter -> contrast -> normalise",
+  "val_acc_1nn_probe": 0.11548913043478261,
+  "baseline_val_acc_1nn_probe": 0.08152173913043478,
+  "selection": "one step changed at a time; best 1-NN VAL accuracy kept (ties keep simpler)",
+  "descriptor": "probe: RGB hist 8x3 + hue hist 16 + gradient-orientation hist (16px cells, 9 bins)",
+  "classifier": "1-NN, Euclidean, features standardised with TRAIN statistics",
+  "n_train": 2944,
+  "n_val": 736,
+  "hardware": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows 11 | Python 3.14.0"
+}
