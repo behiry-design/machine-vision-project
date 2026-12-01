@@ -1,0 +1,9 @@
+step,n_features,ms_per_image,memory_MB_all_splits,hardware
+resize,,1.528,,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
+preprocess,,3.659,,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
+color,90,2.512,2.52,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
+lbp,170,0.885,4.77,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
+glcm,60,1.778,1.68,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
+hog,1764,0.611,49.45,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
+pooled_hog,144,0.814,4.04,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
+TOTAL (all handcrafted),2228,11.787,62.46,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
