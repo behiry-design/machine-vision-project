@@ -1,5 +1,5 @@
 step,ms_per_image,kmeans_fit_s_one_off,memory_MB_all_splits,memory_MB_train,hardware
-resize 224 + greyscale,1.08,73.3,2.8,1.12,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3 | opencv 5.1.0
-SIFT detect + describe,2.828,73.3,2.8,1.12,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3 | opencv 5.1.0
-assign to 100 words + histogram,0.264,73.3,2.8,1.12,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3 | opencv 5.1.0
-TOTAL per image,4.172,73.3,2.8,1.12,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3 | opencv 5.1.0
+resize 224 + greyscale,1.074,71.1,2.8,1.12,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3 | opencv 5.1.0
+SIFT detect + describe,2.788,71.1,2.8,1.12,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3 | opencv 5.1.0
+assign to 100 words + histogram,0.132,71.1,2.8,1.12,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3 | opencv 5.1.0
+TOTAL per image,3.993,71.1,2.8,1.12,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3 | opencv 5.1.0

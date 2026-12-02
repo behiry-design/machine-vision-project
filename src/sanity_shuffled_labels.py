@@ -32,7 +32,7 @@ def feature_sets():
         for fam in family_columns("handcrafted"):
             sets[fam] = ("handcrafted", [fam])
         sets["all_handcrafted"] = ("handcrafted", None)
-    for m in ("backbone", "bovw"):
+    for m in ("backbone", "bovw", "all"):
         if os.path.exists(os.path.join(root, m, "X_train.npy")):
             sets[m] = (m, None)
     return sets

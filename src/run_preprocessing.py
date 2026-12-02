@@ -34,7 +34,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import preprocessing as pp                     # noqa: E402
+import preprocessing as pp
+from features_io import cpu_name                     # noqa: E402
 from probe import probe_features, standardize, one_nn_predict   # noqa: E402
 
 SIZES = [128, 96, 64]
@@ -262,7 +263,7 @@ def main():
         "descriptor": "probe: RGB hist 8x3 + hue hist 16 + gradient-orientation hist (16px cells, 9 bins)",
         "classifier": "1-NN, Euclidean, features standardised with TRAIN statistics",
         "n_train": int(len(data[128][0])), "n_val": int(len(data[128][2])),
-        "hardware": f"{platform.processor() or platform.machine()} | {platform.system()} {platform.release()} | Python {platform.python_version()}",
+        "hardware": f"{cpu_name()} | {platform.system()} {platform.release()} | Python {platform.python_version()}",
     }
     with open(os.path.join(args.out_dir, "final_preprocessing_config.json"), "w") as f:
         json.dump(final, f, indent=2)

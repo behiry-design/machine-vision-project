@@ -40,19 +40,13 @@ from mrmr import mrmr_classif
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from features_io import load_features                              # noqa: E402
 from knn import standardize, knn_predict, accuracy, macro_f1       # noqa: E402
+from features_io import cpu_name                   # noqa: E402
 
 K_VALUES = [20, 50, 100]
 METHODS = ["handcrafted", "backbone", "bovw"]
 OUT_DIR = "results/mrmr"
 N_CLASSES = 37
 
-
-def cpu_name():
-    try:
-        with open("/proc/cpuinfo") as f:
-            return next(l.split(":", 1)[1].strip() for l in f if l.startswith("model name"))
-    except (OSError, StopIteration):
-        return platform.processor() or platform.machine()
 
 
 def main():
@@ -82,9 +76,12 @@ def main():
     for k in K_VALUES:
         idx = [col[n] for n in selected[k]]
         Xtr, Xva, Xte = standardize(X["train"][:, idx], X["val"][:, idx], X["test"][:, idx])
-        t0 = time.perf_counter()
-        pv = knn_predict(Xtr, y["train"], Xva, k=K, metric=metric)
-        pred_ms = 1000 * (time.perf_counter() - t0) / len(Xva)
+        times = []                                   # median of 5 runs: sub-ms timings are noisy
+        for _ in range(5):
+            t0 = time.perf_counter()
+            pv = knn_predict(Xtr, y["train"], Xva, k=K, metric=metric)
+            times.append(1000 * (time.perf_counter() - t0) / len(Xva))
+        pred_ms = float(np.median(times))
         pt = knn_predict(Xtr, y["train"], Xte, k=K, metric=metric)
         methods = [entries[i]["method"] for i in idx]
         rows.append({

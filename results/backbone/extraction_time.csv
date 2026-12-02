@@ -1,6 +1,6 @@
 step,device,ms_per_image,n_features,n_parameters,memory_MB_all_splits,memory_MB_train,hardware
-preprocess (resize 224 + ImageNet norm),cpu,1.574,384,21665664,10.77,4.31,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | GPU NVIDIA GeForce RTX 5070 Laptop GPU | Linux | Python 3.12.3 | torch 2.14.1+cu130
-"forward, batch 64",cuda,1.771,384,21665664,10.77,4.31,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | GPU NVIDIA GeForce RTX 5070 Laptop GPU | Linux | Python 3.12.3 | torch 2.14.1+cu130
-"forward, batch 32",cpu,23.535,384,21665664,10.77,4.31,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | GPU NVIDIA GeForce RTX 5070 Laptop GPU | Linux | Python 3.12.3 | torch 2.14.1+cu130
-TOTAL per image,cuda,3.344,384,21665664,10.77,4.31,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | GPU NVIDIA GeForce RTX 5070 Laptop GPU | Linux | Python 3.12.3 | torch 2.14.1+cu130
-TOTAL per image,cpu,25.109,384,21665664,10.77,4.31,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | GPU NVIDIA GeForce RTX 5070 Laptop GPU | Linux | Python 3.12.3 | torch 2.14.1+cu130
+preprocess (resize 224 + ImageNet norm),cpu,1.459,384,21665664,10.77,4.31,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | GPU NVIDIA GeForce RTX 5070 Laptop GPU | Linux | Python 3.12.3 | torch 2.14.1+cu130
+"forward, batch 64",cuda,1.666,384,21665664,10.77,4.31,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | GPU NVIDIA GeForce RTX 5070 Laptop GPU | Linux | Python 3.12.3 | torch 2.14.1+cu130
+"forward, batch 32",cpu,18.776,384,21665664,10.77,4.31,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | GPU NVIDIA GeForce RTX 5070 Laptop GPU | Linux | Python 3.12.3 | torch 2.14.1+cu130
+TOTAL per image,cuda,3.125,384,21665664,10.77,4.31,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | GPU NVIDIA GeForce RTX 5070 Laptop GPU | Linux | Python 3.12.3 | torch 2.14.1+cu130
+TOTAL per image,cpu,20.235,384,21665664,10.77,4.31,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | GPU NVIDIA GeForce RTX 5070 Laptop GPU | Linux | Python 3.12.3 | torch 2.14.1+cu130

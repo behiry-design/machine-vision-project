@@ -30,3 +30,13 @@ def family_columns(method, features_dir=FEATURES_DIR):
     """{family: [start, end)} column ranges inside the method's matrix."""
     with open(os.path.join(features_dir, method, "families.json")) as f:
         return json.load(f)
+
+
+def cpu_name():
+    """CPU model for the hardware column of the timing tables (Linux: /proc/cpuinfo)."""
+    import platform
+    try:
+        with open("/proc/cpuinfo") as f:
+            return next(l.split(":", 1)[1].strip() for l in f if l.startswith("model name"))
+    except (OSError, StopIteration):
+        return platform.processor() or platform.machine()

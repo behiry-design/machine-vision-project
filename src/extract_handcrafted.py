@@ -27,7 +27,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import preprocessing as pp                         # noqa: E402
+import preprocessing as pp
+from features_io import cpu_name                         # noqa: E402
 import handcrafted as hc                           # noqa: E402
 from run_preprocessing import load_resized         # noqa: E402
 from probe import standardize, one_nn_predict      # noqa: E402
@@ -211,7 +212,7 @@ def main():
                  "ms_per_image": round(total_feat_ms, 3),
                  "memory_MB_all_splits": round(start * 4 * n_all / 2 ** 20, 2)})
     tdf = pd.DataFrame(rows)
-    tdf["hardware"] = f"{platform.processor() or platform.machine()} | {platform.system()} | Python {platform.python_version()}"
+    tdf["hardware"] = f"{cpu_name()} | {platform.system()} | Python {platform.python_version()}"
     tdf.to_csv(os.path.join(args.results_dir, "extraction_time.csv"), index=False)
     print("\n" + tdf.drop(columns="hardware").to_string(index=False))
 

@@ -37,7 +37,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from features_io import load_features                                   # noqa: E402
+from features_io import load_features, cpu_name                                   # noqa: E402
 from knn import standardize, knn_predict, accuracy, macro_f1, confusion_matrix  # noqa: E402
 
 K_VALUES = [3, 5, 9, 15]
@@ -59,22 +59,18 @@ FEATURE_SETS = [
 
 
 def hardware_string():
-    cpu = platform.processor()
-    if os.path.exists("/proc/cpuinfo"):                 # Linux: processor() is often empty
-        with open("/proc/cpuinfo") as f:
-            for line in f:
-                if line.startswith("model name"):
-                    cpu = line.split(":", 1)[1].strip()
-                    break
-    return f"{cpu or platform.machine()} | {platform.system()} {platform.release()} | Python {platform.python_version()}"
+    return f"{cpu_name()} | {platform.system()} {platform.release()} | Python {platform.python_version()}"
 
 
-def timed_predict(Xtr, ytr, Xq, k, metric):
-    """Predictions and milliseconds per query image."""
-    t0 = time.perf_counter()
-    pred = knn_predict(Xtr, ytr, Xq, k=k, metric=metric)
-    ms = 1000.0 * (time.perf_counter() - t0) / len(Xq)
-    return pred, ms
+def timed_predict(Xtr, ytr, Xq, k, metric, repeats=5):
+    """Predictions and milliseconds per query image (median of `repeats` runs, because a
+    single run of well under a millisecond per image is dominated by one-off noise)."""
+    times = []
+    for _ in range(repeats):
+        t0 = time.perf_counter()
+        pred = knn_predict(Xtr, ytr, Xq, k=k, metric=metric)
+        times.append(1000.0 * (time.perf_counter() - t0) / len(Xq))
+    return pred, float(np.median(times))
 
 
 def main():
