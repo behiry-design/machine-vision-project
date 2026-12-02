@@ -1,0 +1,4 @@
+split,images,mean_keypoints,min_keypoints,max_keypoints,images_without_keypoints
+train,2944,322.7,27,1555,0
+val,736,327.5,35,1252,0
+test,3669,333.3,34,1353,0

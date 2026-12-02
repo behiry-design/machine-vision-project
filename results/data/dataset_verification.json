@@ -1,0 +1,9 @@
+{
+  "mirror": "Hugging Face timm/oxford-iiit-pet @ 089695c834a7deb60505b7cc506672db1c31a6aa",
+  "official": "https://thor.robots.ox.ac.uk/datasets/pets/images.tar.gz",
+  "images_in_csvs": 7349,
+  "missing": 0,
+  "compared": 800,
+  "identical": 800,
+  "different": []
+}

@@ -1,0 +1,3486 @@
+{
+ "method": "backbone",
+ "n_features": 384,
+ "network": "deit_small_patch16_224.fb_in1k",
+ "preprocessing": {
+  "size": 224,
+  "interpolation": "bicubic",
+  "aspect_ratio_kept": false,
+  "scale": "0..1",
+  "mean": [
+   0.48500001430511475,
+   0.4560000002384186,
+   0.4059999883174896
+  ],
+  "std": [
+   0.2290000021457672,
+   0.2240000069141388,
+   0.22499999403953552
+  ],
+  "source_images": "original (not the Method 1 64x64 preprocessing)"
+ },
+ "families": {
+  "backbone": [
+   0,
+   384
+  ]
+ },
+ "features": [
+  {
+   "index": 0,
+   "name": "vit_dim000",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 0 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 1,
+   "name": "vit_dim001",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 1 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 2,
+   "name": "vit_dim002",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 2 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 3,
+   "name": "vit_dim003",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 3 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 4,
+   "name": "vit_dim004",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 4 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 5,
+   "name": "vit_dim005",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 5 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 6,
+   "name": "vit_dim006",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 6 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 7,
+   "name": "vit_dim007",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 7 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 8,
+   "name": "vit_dim008",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 8 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 9,
+   "name": "vit_dim009",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 9 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 10,
+   "name": "vit_dim010",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 10 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 11,
+   "name": "vit_dim011",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 11 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 12,
+   "name": "vit_dim012",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 12 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 13,
+   "name": "vit_dim013",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 13 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 14,
+   "name": "vit_dim014",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 14 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 15,
+   "name": "vit_dim015",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 15 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 16,
+   "name": "vit_dim016",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 16 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 17,
+   "name": "vit_dim017",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 17 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 18,
+   "name": "vit_dim018",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 18 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 19,
+   "name": "vit_dim019",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 19 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 20,
+   "name": "vit_dim020",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 20 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 21,
+   "name": "vit_dim021",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 21 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 22,
+   "name": "vit_dim022",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 22 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 23,
+   "name": "vit_dim023",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 23 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 24,
+   "name": "vit_dim024",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 24 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 25,
+   "name": "vit_dim025",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 25 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 26,
+   "name": "vit_dim026",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 26 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 27,
+   "name": "vit_dim027",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 27 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 28,
+   "name": "vit_dim028",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 28 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 29,
+   "name": "vit_dim029",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 29 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 30,
+   "name": "vit_dim030",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 30 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 31,
+   "name": "vit_dim031",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 31 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 32,
+   "name": "vit_dim032",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 32 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 33,
+   "name": "vit_dim033",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 33 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 34,
+   "name": "vit_dim034",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 34 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 35,
+   "name": "vit_dim035",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 35 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 36,
+   "name": "vit_dim036",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 36 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 37,
+   "name": "vit_dim037",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 37 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 38,
+   "name": "vit_dim038",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 38 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 39,
+   "name": "vit_dim039",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 39 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 40,
+   "name": "vit_dim040",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 40 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 41,
+   "name": "vit_dim041",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 41 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 42,
+   "name": "vit_dim042",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 42 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 43,
+   "name": "vit_dim043",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 43 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 44,
+   "name": "vit_dim044",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 44 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 45,
+   "name": "vit_dim045",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 45 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 46,
+   "name": "vit_dim046",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 46 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 47,
+   "name": "vit_dim047",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 47 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 48,
+   "name": "vit_dim048",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 48 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 49,
+   "name": "vit_dim049",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 49 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 50,
+   "name": "vit_dim050",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 50 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 51,
+   "name": "vit_dim051",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 51 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 52,
+   "name": "vit_dim052",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 52 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 53,
+   "name": "vit_dim053",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 53 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 54,
+   "name": "vit_dim054",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 54 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 55,
+   "name": "vit_dim055",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 55 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 56,
+   "name": "vit_dim056",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 56 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 57,
+   "name": "vit_dim057",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 57 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 58,
+   "name": "vit_dim058",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 58 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 59,
+   "name": "vit_dim059",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 59 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 60,
+   "name": "vit_dim060",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 60 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 61,
+   "name": "vit_dim061",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 61 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 62,
+   "name": "vit_dim062",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 62 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 63,
+   "name": "vit_dim063",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 63 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 64,
+   "name": "vit_dim064",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 64 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 65,
+   "name": "vit_dim065",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 65 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 66,
+   "name": "vit_dim066",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 66 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 67,
+   "name": "vit_dim067",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 67 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 68,
+   "name": "vit_dim068",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 68 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 69,
+   "name": "vit_dim069",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 69 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 70,
+   "name": "vit_dim070",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 70 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 71,
+   "name": "vit_dim071",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 71 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 72,
+   "name": "vit_dim072",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 72 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 73,
+   "name": "vit_dim073",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 73 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 74,
+   "name": "vit_dim074",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 74 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 75,
+   "name": "vit_dim075",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 75 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 76,
+   "name": "vit_dim076",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 76 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 77,
+   "name": "vit_dim077",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 77 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 78,
+   "name": "vit_dim078",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 78 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 79,
+   "name": "vit_dim079",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 79 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 80,
+   "name": "vit_dim080",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 80 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 81,
+   "name": "vit_dim081",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 81 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 82,
+   "name": "vit_dim082",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 82 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 83,
+   "name": "vit_dim083",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 83 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 84,
+   "name": "vit_dim084",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 84 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 85,
+   "name": "vit_dim085",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 85 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 86,
+   "name": "vit_dim086",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 86 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 87,
+   "name": "vit_dim087",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 87 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 88,
+   "name": "vit_dim088",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 88 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 89,
+   "name": "vit_dim089",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 89 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 90,
+   "name": "vit_dim090",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 90 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 91,
+   "name": "vit_dim091",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 91 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 92,
+   "name": "vit_dim092",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 92 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 93,
+   "name": "vit_dim093",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 93 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 94,
+   "name": "vit_dim094",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 94 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 95,
+   "name": "vit_dim095",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 95 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 96,
+   "name": "vit_dim096",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 96 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 97,
+   "name": "vit_dim097",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 97 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 98,
+   "name": "vit_dim098",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 98 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 99,
+   "name": "vit_dim099",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 99 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 100,
+   "name": "vit_dim100",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 100 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 101,
+   "name": "vit_dim101",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 101 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 102,
+   "name": "vit_dim102",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 102 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 103,
+   "name": "vit_dim103",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 103 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 104,
+   "name": "vit_dim104",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 104 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 105,
+   "name": "vit_dim105",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 105 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 106,
+   "name": "vit_dim106",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 106 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 107,
+   "name": "vit_dim107",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 107 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 108,
+   "name": "vit_dim108",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 108 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 109,
+   "name": "vit_dim109",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 109 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 110,
+   "name": "vit_dim110",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 110 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 111,
+   "name": "vit_dim111",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 111 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 112,
+   "name": "vit_dim112",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 112 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 113,
+   "name": "vit_dim113",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 113 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 114,
+   "name": "vit_dim114",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 114 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 115,
+   "name": "vit_dim115",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 115 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 116,
+   "name": "vit_dim116",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 116 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 117,
+   "name": "vit_dim117",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 117 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 118,
+   "name": "vit_dim118",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 118 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 119,
+   "name": "vit_dim119",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 119 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 120,
+   "name": "vit_dim120",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 120 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 121,
+   "name": "vit_dim121",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 121 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 122,
+   "name": "vit_dim122",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 122 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 123,
+   "name": "vit_dim123",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 123 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 124,
+   "name": "vit_dim124",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 124 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 125,
+   "name": "vit_dim125",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 125 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 126,
+   "name": "vit_dim126",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 126 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 127,
+   "name": "vit_dim127",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 127 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 128,
+   "name": "vit_dim128",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 128 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 129,
+   "name": "vit_dim129",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 129 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 130,
+   "name": "vit_dim130",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 130 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 131,
+   "name": "vit_dim131",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 131 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 132,
+   "name": "vit_dim132",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 132 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 133,
+   "name": "vit_dim133",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 133 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 134,
+   "name": "vit_dim134",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 134 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 135,
+   "name": "vit_dim135",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 135 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 136,
+   "name": "vit_dim136",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 136 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 137,
+   "name": "vit_dim137",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 137 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 138,
+   "name": "vit_dim138",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 138 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 139,
+   "name": "vit_dim139",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 139 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 140,
+   "name": "vit_dim140",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 140 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 141,
+   "name": "vit_dim141",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 141 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 142,
+   "name": "vit_dim142",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 142 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 143,
+   "name": "vit_dim143",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 143 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 144,
+   "name": "vit_dim144",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 144 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 145,
+   "name": "vit_dim145",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 145 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 146,
+   "name": "vit_dim146",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 146 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 147,
+   "name": "vit_dim147",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 147 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 148,
+   "name": "vit_dim148",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 148 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 149,
+   "name": "vit_dim149",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 149 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 150,
+   "name": "vit_dim150",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 150 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 151,
+   "name": "vit_dim151",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 151 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 152,
+   "name": "vit_dim152",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 152 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 153,
+   "name": "vit_dim153",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 153 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 154,
+   "name": "vit_dim154",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 154 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 155,
+   "name": "vit_dim155",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 155 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 156,
+   "name": "vit_dim156",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 156 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 157,
+   "name": "vit_dim157",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 157 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 158,
+   "name": "vit_dim158",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 158 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 159,
+   "name": "vit_dim159",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 159 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 160,
+   "name": "vit_dim160",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 160 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 161,
+   "name": "vit_dim161",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 161 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 162,
+   "name": "vit_dim162",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 162 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 163,
+   "name": "vit_dim163",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 163 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 164,
+   "name": "vit_dim164",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 164 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 165,
+   "name": "vit_dim165",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 165 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 166,
+   "name": "vit_dim166",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 166 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 167,
+   "name": "vit_dim167",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 167 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 168,
+   "name": "vit_dim168",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 168 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 169,
+   "name": "vit_dim169",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 169 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 170,
+   "name": "vit_dim170",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 170 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 171,
+   "name": "vit_dim171",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 171 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 172,
+   "name": "vit_dim172",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 172 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 173,
+   "name": "vit_dim173",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 173 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 174,
+   "name": "vit_dim174",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 174 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 175,
+   "name": "vit_dim175",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 175 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 176,
+   "name": "vit_dim176",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 176 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 177,
+   "name": "vit_dim177",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 177 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 178,
+   "name": "vit_dim178",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 178 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 179,
+   "name": "vit_dim179",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 179 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 180,
+   "name": "vit_dim180",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 180 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 181,
+   "name": "vit_dim181",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 181 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 182,
+   "name": "vit_dim182",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 182 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 183,
+   "name": "vit_dim183",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 183 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 184,
+   "name": "vit_dim184",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 184 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 185,
+   "name": "vit_dim185",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 185 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 186,
+   "name": "vit_dim186",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 186 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 187,
+   "name": "vit_dim187",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 187 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 188,
+   "name": "vit_dim188",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 188 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 189,
+   "name": "vit_dim189",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 189 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 190,
+   "name": "vit_dim190",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 190 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 191,
+   "name": "vit_dim191",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 191 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 192,
+   "name": "vit_dim192",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 192 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 193,
+   "name": "vit_dim193",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 193 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 194,
+   "name": "vit_dim194",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 194 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 195,
+   "name": "vit_dim195",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 195 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 196,
+   "name": "vit_dim196",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 196 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 197,
+   "name": "vit_dim197",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 197 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 198,
+   "name": "vit_dim198",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 198 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 199,
+   "name": "vit_dim199",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 199 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 200,
+   "name": "vit_dim200",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 200 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 201,
+   "name": "vit_dim201",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 201 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 202,
+   "name": "vit_dim202",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 202 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 203,
+   "name": "vit_dim203",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 203 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 204,
+   "name": "vit_dim204",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 204 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 205,
+   "name": "vit_dim205",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 205 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 206,
+   "name": "vit_dim206",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 206 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 207,
+   "name": "vit_dim207",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 207 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 208,
+   "name": "vit_dim208",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 208 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 209,
+   "name": "vit_dim209",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 209 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 210,
+   "name": "vit_dim210",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 210 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 211,
+   "name": "vit_dim211",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 211 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 212,
+   "name": "vit_dim212",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 212 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 213,
+   "name": "vit_dim213",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 213 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 214,
+   "name": "vit_dim214",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 214 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 215,
+   "name": "vit_dim215",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 215 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 216,
+   "name": "vit_dim216",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 216 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 217,
+   "name": "vit_dim217",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 217 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 218,
+   "name": "vit_dim218",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 218 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 219,
+   "name": "vit_dim219",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 219 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 220,
+   "name": "vit_dim220",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 220 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 221,
+   "name": "vit_dim221",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 221 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 222,
+   "name": "vit_dim222",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 222 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 223,
+   "name": "vit_dim223",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 223 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 224,
+   "name": "vit_dim224",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 224 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 225,
+   "name": "vit_dim225",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 225 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 226,
+   "name": "vit_dim226",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 226 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 227,
+   "name": "vit_dim227",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 227 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 228,
+   "name": "vit_dim228",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 228 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 229,
+   "name": "vit_dim229",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 229 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 230,
+   "name": "vit_dim230",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 230 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 231,
+   "name": "vit_dim231",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 231 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 232,
+   "name": "vit_dim232",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 232 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 233,
+   "name": "vit_dim233",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 233 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 234,
+   "name": "vit_dim234",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 234 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 235,
+   "name": "vit_dim235",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 235 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 236,
+   "name": "vit_dim236",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 236 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 237,
+   "name": "vit_dim237",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 237 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 238,
+   "name": "vit_dim238",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 238 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 239,
+   "name": "vit_dim239",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 239 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 240,
+   "name": "vit_dim240",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 240 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 241,
+   "name": "vit_dim241",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 241 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 242,
+   "name": "vit_dim242",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 242 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 243,
+   "name": "vit_dim243",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 243 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 244,
+   "name": "vit_dim244",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 244 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 245,
+   "name": "vit_dim245",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 245 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 246,
+   "name": "vit_dim246",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 246 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 247,
+   "name": "vit_dim247",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 247 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 248,
+   "name": "vit_dim248",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 248 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 249,
+   "name": "vit_dim249",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 249 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 250,
+   "name": "vit_dim250",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 250 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 251,
+   "name": "vit_dim251",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 251 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 252,
+   "name": "vit_dim252",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 252 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 253,
+   "name": "vit_dim253",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 253 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 254,
+   "name": "vit_dim254",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 254 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 255,
+   "name": "vit_dim255",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 255 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 256,
+   "name": "vit_dim256",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 256 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 257,
+   "name": "vit_dim257",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 257 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 258,
+   "name": "vit_dim258",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 258 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 259,
+   "name": "vit_dim259",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 259 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 260,
+   "name": "vit_dim260",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 260 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 261,
+   "name": "vit_dim261",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 261 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 262,
+   "name": "vit_dim262",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 262 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 263,
+   "name": "vit_dim263",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 263 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 264,
+   "name": "vit_dim264",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 264 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 265,
+   "name": "vit_dim265",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 265 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 266,
+   "name": "vit_dim266",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 266 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 267,
+   "name": "vit_dim267",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 267 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 268,
+   "name": "vit_dim268",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 268 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 269,
+   "name": "vit_dim269",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 269 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 270,
+   "name": "vit_dim270",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 270 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 271,
+   "name": "vit_dim271",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 271 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 272,
+   "name": "vit_dim272",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 272 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 273,
+   "name": "vit_dim273",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 273 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 274,
+   "name": "vit_dim274",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 274 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 275,
+   "name": "vit_dim275",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 275 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 276,
+   "name": "vit_dim276",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 276 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 277,
+   "name": "vit_dim277",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 277 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 278,
+   "name": "vit_dim278",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 278 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 279,
+   "name": "vit_dim279",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 279 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 280,
+   "name": "vit_dim280",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 280 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 281,
+   "name": "vit_dim281",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 281 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 282,
+   "name": "vit_dim282",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 282 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 283,
+   "name": "vit_dim283",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 283 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 284,
+   "name": "vit_dim284",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 284 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 285,
+   "name": "vit_dim285",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 285 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 286,
+   "name": "vit_dim286",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 286 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 287,
+   "name": "vit_dim287",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 287 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 288,
+   "name": "vit_dim288",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 288 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 289,
+   "name": "vit_dim289",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 289 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 290,
+   "name": "vit_dim290",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 290 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 291,
+   "name": "vit_dim291",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 291 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 292,
+   "name": "vit_dim292",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 292 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 293,
+   "name": "vit_dim293",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 293 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 294,
+   "name": "vit_dim294",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 294 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 295,
+   "name": "vit_dim295",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 295 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 296,
+   "name": "vit_dim296",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 296 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 297,
+   "name": "vit_dim297",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 297 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 298,
+   "name": "vit_dim298",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 298 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 299,
+   "name": "vit_dim299",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 299 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 300,
+   "name": "vit_dim300",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 300 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 301,
+   "name": "vit_dim301",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 301 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 302,
+   "name": "vit_dim302",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 302 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 303,
+   "name": "vit_dim303",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 303 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 304,
+   "name": "vit_dim304",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 304 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 305,
+   "name": "vit_dim305",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 305 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 306,
+   "name": "vit_dim306",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 306 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 307,
+   "name": "vit_dim307",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 307 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 308,
+   "name": "vit_dim308",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 308 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 309,
+   "name": "vit_dim309",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 309 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 310,
+   "name": "vit_dim310",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 310 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 311,
+   "name": "vit_dim311",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 311 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 312,
+   "name": "vit_dim312",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 312 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 313,
+   "name": "vit_dim313",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 313 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 314,
+   "name": "vit_dim314",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 314 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 315,
+   "name": "vit_dim315",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 315 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 316,
+   "name": "vit_dim316",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 316 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 317,
+   "name": "vit_dim317",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 317 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 318,
+   "name": "vit_dim318",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 318 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 319,
+   "name": "vit_dim319",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 319 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 320,
+   "name": "vit_dim320",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 320 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 321,
+   "name": "vit_dim321",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 321 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 322,
+   "name": "vit_dim322",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 322 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 323,
+   "name": "vit_dim323",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 323 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 324,
+   "name": "vit_dim324",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 324 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 325,
+   "name": "vit_dim325",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 325 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 326,
+   "name": "vit_dim326",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 326 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 327,
+   "name": "vit_dim327",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 327 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 328,
+   "name": "vit_dim328",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 328 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 329,
+   "name": "vit_dim329",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 329 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 330,
+   "name": "vit_dim330",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 330 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 331,
+   "name": "vit_dim331",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 331 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 332,
+   "name": "vit_dim332",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 332 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 333,
+   "name": "vit_dim333",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 333 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 334,
+   "name": "vit_dim334",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 334 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 335,
+   "name": "vit_dim335",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 335 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 336,
+   "name": "vit_dim336",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 336 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 337,
+   "name": "vit_dim337",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 337 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 338,
+   "name": "vit_dim338",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 338 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 339,
+   "name": "vit_dim339",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 339 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 340,
+   "name": "vit_dim340",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 340 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 341,
+   "name": "vit_dim341",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 341 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 342,
+   "name": "vit_dim342",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 342 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 343,
+   "name": "vit_dim343",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 343 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 344,
+   "name": "vit_dim344",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 344 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 345,
+   "name": "vit_dim345",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 345 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 346,
+   "name": "vit_dim346",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 346 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 347,
+   "name": "vit_dim347",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 347 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 348,
+   "name": "vit_dim348",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 348 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 349,
+   "name": "vit_dim349",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 349 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 350,
+   "name": "vit_dim350",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 350 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 351,
+   "name": "vit_dim351",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 351 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 352,
+   "name": "vit_dim352",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 352 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 353,
+   "name": "vit_dim353",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 353 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 354,
+   "name": "vit_dim354",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 354 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 355,
+   "name": "vit_dim355",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 355 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 356,
+   "name": "vit_dim356",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 356 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 357,
+   "name": "vit_dim357",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 357 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 358,
+   "name": "vit_dim358",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 358 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 359,
+   "name": "vit_dim359",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 359 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 360,
+   "name": "vit_dim360",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 360 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 361,
+   "name": "vit_dim361",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 361 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 362,
+   "name": "vit_dim362",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 362 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 363,
+   "name": "vit_dim363",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 363 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 364,
+   "name": "vit_dim364",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 364 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 365,
+   "name": "vit_dim365",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 365 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 366,
+   "name": "vit_dim366",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 366 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 367,
+   "name": "vit_dim367",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 367 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 368,
+   "name": "vit_dim368",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 368 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 369,
+   "name": "vit_dim369",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 369 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 370,
+   "name": "vit_dim370",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 370 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 371,
+   "name": "vit_dim371",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 371 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 372,
+   "name": "vit_dim372",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 372 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 373,
+   "name": "vit_dim373",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 373 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 374,
+   "name": "vit_dim374",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 374 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 375,
+   "name": "vit_dim375",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 375 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 376,
+   "name": "vit_dim376",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 376 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 377,
+   "name": "vit_dim377",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 377 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 378,
+   "name": "vit_dim378",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 378 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 379,
+   "name": "vit_dim379",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 379 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 380,
+   "name": "vit_dim380",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 380 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 381,
+   "name": "vit_dim381",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 381 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 382,
+   "name": "vit_dim382",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 382 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  },
+  {
+   "index": 383,
+   "name": "vit_dim383",
+   "method": "backbone",
+   "family": "backbone",
+   "computation": "Dimension 383 of the CLS-token embedding of frozen DeiT-S/16 (deit_small_patch16_224.fb_in1k), taken after the final LayerNorm (model.norm) that follows transformer block 12; classification head removed, no training or fine-tuning",
+   "preprocessing": "rgb|resize224_bicubic|imagenet_norm",
+   "resolution": "224x224"
+  }
+ ]
+}

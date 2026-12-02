@@ -1,0 +1,9 @@
+step,n_features,ms_per_image,memory_MB_all_splits,hardware
+resize,,0.442,,x86_64 | Linux | Python 3.12.3
+preprocess,,1.686,,x86_64 | Linux | Python 3.12.3
+color,90,1.095,2.52,x86_64 | Linux | Python 3.12.3
+lbp,170,0.322,4.77,x86_64 | Linux | Python 3.12.3
+glcm,60,0.571,1.68,x86_64 | Linux | Python 3.12.3
+hog,1764,0.283,49.45,x86_64 | Linux | Python 3.12.3
+pooled_hog,144,0.348,4.04,x86_64 | Linux | Python 3.12.3
+TOTAL (all handcrafted),2228,4.747,62.46,x86_64 | Linux | Python 3.12.3

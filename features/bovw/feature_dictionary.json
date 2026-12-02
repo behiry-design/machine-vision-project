@@ -1,0 +1,914 @@
+{
+ "method": "bovw",
+ "n_features": 100,
+ "sift": "cv2.SIFT_create() defaults, opencv 5.1.0",
+ "vocabulary": "k-means (scikit-learn, k-means++, seed 42, 1 thread) on 545461 TRAIN descriptors; k=100 chosen on VAL from [100, 200, 500]",
+ "families": {
+  "bovw": [
+   0,
+   100
+  ]
+ },
+ "features": [
+  {
+   "index": 0,
+   "name": "bovw_word000",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 0 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 1,
+   "name": "bovw_word001",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 1 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 2,
+   "name": "bovw_word002",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 2 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 3,
+   "name": "bovw_word003",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 3 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 4,
+   "name": "bovw_word004",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 4 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 5,
+   "name": "bovw_word005",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 5 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 6,
+   "name": "bovw_word006",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 6 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 7,
+   "name": "bovw_word007",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 7 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 8,
+   "name": "bovw_word008",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 8 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 9,
+   "name": "bovw_word009",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 9 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 10,
+   "name": "bovw_word010",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 10 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 11,
+   "name": "bovw_word011",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 11 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 12,
+   "name": "bovw_word012",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 12 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 13,
+   "name": "bovw_word013",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 13 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 14,
+   "name": "bovw_word014",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 14 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 15,
+   "name": "bovw_word015",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 15 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 16,
+   "name": "bovw_word016",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 16 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 17,
+   "name": "bovw_word017",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 17 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 18,
+   "name": "bovw_word018",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 18 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 19,
+   "name": "bovw_word019",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 19 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 20,
+   "name": "bovw_word020",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 20 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 21,
+   "name": "bovw_word021",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 21 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 22,
+   "name": "bovw_word022",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 22 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 23,
+   "name": "bovw_word023",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 23 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 24,
+   "name": "bovw_word024",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 24 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 25,
+   "name": "bovw_word025",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 25 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 26,
+   "name": "bovw_word026",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 26 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 27,
+   "name": "bovw_word027",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 27 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 28,
+   "name": "bovw_word028",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 28 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 29,
+   "name": "bovw_word029",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 29 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 30,
+   "name": "bovw_word030",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 30 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 31,
+   "name": "bovw_word031",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 31 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 32,
+   "name": "bovw_word032",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 32 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 33,
+   "name": "bovw_word033",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 33 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 34,
+   "name": "bovw_word034",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 34 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 35,
+   "name": "bovw_word035",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 35 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 36,
+   "name": "bovw_word036",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 36 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 37,
+   "name": "bovw_word037",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 37 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 38,
+   "name": "bovw_word038",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 38 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 39,
+   "name": "bovw_word039",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 39 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 40,
+   "name": "bovw_word040",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 40 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 41,
+   "name": "bovw_word041",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 41 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 42,
+   "name": "bovw_word042",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 42 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 43,
+   "name": "bovw_word043",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 43 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 44,
+   "name": "bovw_word044",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 44 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 45,
+   "name": "bovw_word045",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 45 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 46,
+   "name": "bovw_word046",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 46 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 47,
+   "name": "bovw_word047",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 47 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 48,
+   "name": "bovw_word048",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 48 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 49,
+   "name": "bovw_word049",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 49 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 50,
+   "name": "bovw_word050",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 50 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 51,
+   "name": "bovw_word051",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 51 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 52,
+   "name": "bovw_word052",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 52 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 53,
+   "name": "bovw_word053",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 53 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 54,
+   "name": "bovw_word054",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 54 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 55,
+   "name": "bovw_word055",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 55 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 56,
+   "name": "bovw_word056",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 56 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 57,
+   "name": "bovw_word057",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 57 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 58,
+   "name": "bovw_word058",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 58 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 59,
+   "name": "bovw_word059",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 59 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 60,
+   "name": "bovw_word060",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 60 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 61,
+   "name": "bovw_word061",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 61 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 62,
+   "name": "bovw_word062",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 62 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 63,
+   "name": "bovw_word063",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 63 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 64,
+   "name": "bovw_word064",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 64 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 65,
+   "name": "bovw_word065",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 65 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 66,
+   "name": "bovw_word066",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 66 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 67,
+   "name": "bovw_word067",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 67 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 68,
+   "name": "bovw_word068",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 68 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 69,
+   "name": "bovw_word069",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 69 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 70,
+   "name": "bovw_word070",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 70 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 71,
+   "name": "bovw_word071",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 71 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 72,
+   "name": "bovw_word072",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 72 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 73,
+   "name": "bovw_word073",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 73 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 74,
+   "name": "bovw_word074",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 74 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 75,
+   "name": "bovw_word075",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 75 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 76,
+   "name": "bovw_word076",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 76 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 77,
+   "name": "bovw_word077",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 77 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 78,
+   "name": "bovw_word078",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 78 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 79,
+   "name": "bovw_word079",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 79 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 80,
+   "name": "bovw_word080",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 80 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 81,
+   "name": "bovw_word081",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 81 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 82,
+   "name": "bovw_word082",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 82 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 83,
+   "name": "bovw_word083",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 83 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 84,
+   "name": "bovw_word084",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 84 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 85,
+   "name": "bovw_word085",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 85 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 86,
+   "name": "bovw_word086",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 86 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 87,
+   "name": "bovw_word087",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 87 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 88,
+   "name": "bovw_word088",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 88 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 89,
+   "name": "bovw_word089",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 89 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 90,
+   "name": "bovw_word090",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 90 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 91,
+   "name": "bovw_word091",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 91 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 92,
+   "name": "bovw_word092",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 92 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 93,
+   "name": "bovw_word093",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 93 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 94,
+   "name": "bovw_word094",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 94 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 95,
+   "name": "bovw_word095",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 95 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 96,
+   "name": "bovw_word096",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 96 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 97,
+   "name": "bovw_word097",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 97 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 98,
+   "name": "bovw_word098",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 98 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  },
+  {
+   "index": 99,
+   "name": "bovw_word099",
+   "method": "bovw",
+   "family": "bovw",
+   "computation": "Fraction of the image's SIFT descriptors whose nearest visual word (Euclidean) is word 99 of a 100-word k-means vocabulary fitted on TRAIN descriptors (<= 200 per image); histogram L1-normalised, all zeros if no keypoints",
+   "preprocessing": "rgb|resize224_bicubic|gray",
+   "resolution": "224x224"
+  }
+ ]
+}
