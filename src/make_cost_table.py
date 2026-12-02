@@ -43,8 +43,12 @@ def main():
 
     cols = ["component", "setting", "device", "extraction_ms_per_image", "one_off_s",
             "prediction_ms_per_image", "memory_MB", "hardware"]
-    pd.DataFrame(rows, columns=cols).to_csv("results/table_1_5_cost.csv", index=False)
-    print(pd.DataFrame(rows, columns=cols).drop(columns="hardware").to_string(index=False))
+    table = pd.DataFrame(rows, columns=cols)
+    table.insert(7, "memory_scope", table["component"].map(
+        {"extraction": "feature matrix, all 3 splits", "mRMR": "TRAIN matrix (selected columns)",
+         "K-NN": "TRAIN matrix"}))
+    table.to_csv("results/table_1_5_cost.csv", index=False)
+    print(table.drop(columns="hardware").to_string(index=False))
 
 
 if __name__ == "__main__":

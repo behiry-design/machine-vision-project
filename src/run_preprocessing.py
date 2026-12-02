@@ -36,7 +36,8 @@ import matplotlib.pyplot as plt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import preprocessing as pp
 from features_io import cpu_name                     # noqa: E402
-from probe import probe_features, standardize, one_nn_predict   # noqa: E402
+from probe import probe_features                       # noqa: E402
+from knn import standardize, knn_predict               # noqa: E402
 
 SIZES = [128, 96, 64]
 FILTERS = [
@@ -111,7 +112,7 @@ def evaluate(cfg, data, results, stage, seen):
     Ftr, pre_tr, feat_tr = extract(Xtr, cfg)
     Fva, pre_va, feat_va = extract(Xva, cfg)
     Ftr_s, Fva_s = standardize(Ftr, Fva)
-    pred = one_nn_predict(Ftr_s, ytr, Fva_s)
+    pred = knn_predict(Ftr_s, ytr, Fva_s, k=1, metric="euclidean")
     acc = float((pred == yva).mean())
 
     n_all = len(Xtr) + len(Xva)

@@ -38,15 +38,13 @@ import matplotlib.pyplot as plt
 from mrmr import mrmr_classif
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from features_io import load_features                              # noqa: E402
+from features_io import load_features, cpu_name                    # noqa: E402
 from knn import standardize, knn_predict, accuracy, macro_f1       # noqa: E402
-from features_io import cpu_name                   # noqa: E402
 
 K_VALUES = [20, 50, 100]
 METHODS = ["handcrafted", "backbone", "bovw"]
 OUT_DIR = "results/mrmr"
 N_CLASSES = 37
-
 
 
 def main():

@@ -1,8 +1,8 @@
 """
-probe.py  —  fixed descriptor + 1-NN used ONLY to compare preprocessing settings.
+probe.py  —  fixed descriptor used ONLY to compare preprocessing settings (Table 1.1).
 
 The project says: "Change one step at a time, keep the descriptor and classifier
-fixed". This file is that fixed descriptor and classifier.
+fixed". This file is that fixed descriptor.
 
 Probe descriptor (simple, from scratch, sensitive to the preprocessing steps):
   * RGB histogram, 8 bins per channel                       -> 24 features
@@ -14,7 +14,7 @@ Probe descriptor (simple, from scratch, sensitive to the preprocessing steps):
 Once the team's real handcrafted descriptors (colour, LBP, GLCM, HOG) are ready,
 they can replace `probe_features` and the experiment can be re-run unchanged.
 
-1-NN: Euclidean distance, features standardised with TRAIN statistics, NumPy only.
+The 1-NN classifier comes from src/knn.py (k=1, Euclidean, TRAIN-standardised).
 """
 import numpy as np
 from matplotlib.colors import rgb_to_hsv
@@ -55,23 +55,3 @@ def probe_features(img):
     grad = grad / (np.linalg.norm(grad, axis=1, keepdims=True) + 1e-6)
 
     return np.concatenate(rgb_hist + [hue_hist, grad.ravel()]).astype(np.float32)
-
-
-def standardize(train, *others):
-    """Standardise with TRAIN mean/std only (no leakage)."""
-    mu = train.mean(axis=0)
-    sd = train.std(axis=0)
-    sd[sd < 1e-8] = 1.0
-    out = [(train - mu) / sd] + [(o - mu) / sd for o in others]
-    return out
-
-
-def one_nn_predict(X_train, y_train, X_query, batch=512):
-    """1-NN, Euclidean, vectorised: ||a-b||^2 = ||a||^2 + ||b||^2 - 2 a.b"""
-    tr_sq = (X_train ** 2).sum(axis=1)
-    preds = np.empty(len(X_query), dtype=y_train.dtype)
-    for s in range(0, len(X_query), batch):
-        q = X_query[s:s + batch]
-        d2 = (q ** 2).sum(axis=1)[:, None] + tr_sq[None, :] - 2.0 * q @ X_train.T
-        preds[s:s + batch] = y_train[np.argmin(d2, axis=1)]
-    return preds

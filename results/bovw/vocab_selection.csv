@@ -1,4 +1,4 @@
 vocab_size,val_acc_1nn,val_correct,kmeans_fit_s,kmeans_iterations,kmeans_converged,train_hist_zero_fraction,chosen
-100,0.0734,54,71.1,372,True,0.157,True
-200,0.0639,47,110.1,298,True,0.331,False
-500,0.0611,45,250.7,282,True,0.597,False
+100,0.0734,54,71.0,372,True,0.157,True
+200,0.0639,47,109.7,298,True,0.331,False
+500,0.0611,45,250.5,282,True,0.597,False

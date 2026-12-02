@@ -32,7 +32,7 @@ import matplotlib.pyplot as plt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bovw as bw                                  # noqa: E402
 from preprocessing import load_rgb                 # noqa: E402
-from probe import standardize, one_nn_predict      # noqa: E402
+from knn import standardize, knn_predict           # noqa: E402
 from features_io import cpu_name                   # noqa: E402
 
 SPLITS = ("train", "val", "test")
@@ -65,7 +65,7 @@ def load_descriptors(df, data_dir, cache_path):
 
 def val_accuracy(Htr, ytr, Hva, yva):
     a, b = standardize(Htr, Hva)
-    return float((one_nn_predict(a, ytr, b) == yva).mean())
+    return float((knn_predict(a, ytr, b) == yva).mean())
 
 
 def fig_keypoints(rows, data_dir, centroids, path):
