@@ -13,7 +13,6 @@ __pycache__/
 .venv/
 venv/
 
-# Local settings and course handout
+# Local files (Claude settings, personal notes)
 .claude/
-Project Description_Fall 26.pdf
 study_guide_m1.html
