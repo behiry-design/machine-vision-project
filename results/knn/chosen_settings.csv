@@ -7,3 +7,4 @@ pooled_hog,3,cosine,0.0978
 all_handcrafted,15,cosine,0.1372
 backbone,3,cosine,0.9185
 bovw,15,cosine,0.106
+all,15,cosine,0.7106

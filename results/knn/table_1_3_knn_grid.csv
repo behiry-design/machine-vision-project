@@ -63,3 +63,11 @@ bovw,9,euclidean,0.0938,False,
 bovw,9,cosine,0.0883,False,
 bovw,15,euclidean,0.091,False,
 bovw,15,cosine,0.106,True,0.0916
+all,3,euclidean,0.5611,False,
+all,3,cosine,0.5897,False,
+all,5,euclidean,0.5951,False,
+all,5,cosine,0.6495,False,
+all,9,euclidean,0.625,False,
+all,9,cosine,0.678,False,
+all,15,euclidean,0.6508,False,
+all,15,cosine,0.7106,True,0.6729
