@@ -1,0 +1,4 @@
+vocab_size,val_acc_1nn,val_correct,n_val,val_acc_se,kmeans_fit_s_1thread,kmeans_n_iter,kmeans_converged,kmeans_inertia,assign_ms_per_image_batched,n_vocab_descriptors,train_hist_zero_fraction,diag_val_acc_euclidean_raw,diag_val_acc_cosine_raw,diag_val_acc_hellinger_raw,chosen
+100,0.0734,54,736,0.0096,71.43,372,True,45419200512.0,0.269,545461,0.157,0.0897,0.0897,0.0815,True
+200,0.0639,47,736,0.009,110.94,298,True,42244612096.0,0.173,545461,0.331,0.0761,0.0815,0.0707,False
+500,0.0611,45,736,0.0088,252.47,282,True,38533443584.0,0.392,545461,0.597,0.0652,0.0951,0.0693,False

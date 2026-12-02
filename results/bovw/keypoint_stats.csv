@@ -1,0 +1,4 @@
+split,n_images,total_descriptors,mean_per_image,median_per_image,min_per_image,max_per_image,images_with_no_keypoints,images_with_fewer_than_10
+train,2944,950061,322.7,291,27,1555,0,0
+val,736,241046,327.5,285,35,1252,0,0
+test,3669,1222780,333.3,293,34,1353,0,0

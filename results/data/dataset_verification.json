@@ -1,0 +1,17 @@
+{
+  "mirror": {
+    "source": "Hugging Face dataset timm/oxford-iiit-pet",
+    "revision": "089695c834a7deb60505b7cc506672db1c31a6aa",
+    "how": "raw JPEG bytes from the parquet 'image' column written unchanged as <image_id>.jpg"
+  },
+  "official_archive": "https://thor.robots.ox.ac.uk/datasets/pets/images.tar.gz",
+  "official_bytes_read_limit_MB": 300.0,
+  "n_images_in_csvs": 7349,
+  "missing": 0,
+  "unreadable": 0,
+  "label_mismatches_vs_official_lists": 0,
+  "byte_compared": 822,
+  "byte_identical": 822,
+  "byte_different": [],
+  "comparison_end": "stopped after the --max_mb limit or a read error (TimeoutError)"
+}

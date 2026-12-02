@@ -1,0 +1,9 @@
+feature_set,n_features,val_acc_true_labels,val_acc_shuffled_mean,val_acc_shuffled_max,chance,n_permutations
+color,90,0.0978,0.0231,0.0353,0.027,5
+lbp,170,0.0829,0.0283,0.038,0.027,5
+glcm,60,0.0625,0.0269,0.0448,0.027,5
+hog,1764,0.0774,0.0277,0.038,0.027,5
+pooled_hog,144,0.0883,0.0302,0.0367,0.027,5
+all_handcrafted,2228,0.1005,0.0296,0.038,0.027,5
+backbone,384,0.8954,0.0302,0.0408,0.027,5
+bovw,100,0.0734,0.0304,0.0353,0.027,5
