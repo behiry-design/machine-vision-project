@@ -29,7 +29,7 @@ python src/sanity_shuffled_labels.py   # leakage check: shuffled TRAIN labels ->
 python -m pytest -q tests/
 ```
 
-About 25 minutes on an i7-13650HX + RTX 5070 laptop. All reported timings come from one run on that machine.
+About 12 minutes on an i7-13650HX + RTX 5070 laptop (measured). All reported timings come from one run on that machine.
 
 `notebooks/demo_table_1_3.ipynb` reproduces Table 1.3 from the cached features in a few seconds.
 
