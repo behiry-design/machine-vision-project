@@ -1,7 +1,0 @@
-feature_set,n_features,val_acc_1nn
-color,90,0.0978
-lbp,170,0.0829
-glcm,60,0.0625
-hog,1764,0.0774
-pooled_hog,144,0.0883
-all_handcrafted,2228,0.1005

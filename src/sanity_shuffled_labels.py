@@ -19,7 +19,7 @@ import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from features_io import load_features, family_columns     # noqa: E402
-from probe import standardize, one_nn_predict             # noqa: E402
+from knn import standardize, knn_predict                 # noqa: E402
 
 N_PERM = 5
 
@@ -32,7 +32,7 @@ def feature_sets():
         for fam in family_columns("handcrafted"):
             sets[fam] = ("handcrafted", [fam])
         sets["all_handcrafted"] = ("handcrafted", None)
-    for m in ("backbone", "bovw"):
+    for m in ("backbone", "bovw", "all"):
         if os.path.exists(os.path.join(root, m, "X_train.npy")):
             sets[m] = (m, None)
     return sets
@@ -44,8 +44,8 @@ def main():
         Xtr, ytr = load_features(method, "train", fams)
         Xva, yva = load_features(method, "val", fams)
         a, b = standardize(Xtr, Xva)
-        true_acc = float((one_nn_predict(a, ytr, b) == yva).mean())
-        shuf = [float((one_nn_predict(a, np.random.default_rng(s).permutation(ytr), b) == yva).mean())
+        true_acc = float((knn_predict(a, ytr, b) == yva).mean())
+        shuf = [float((knn_predict(a, np.random.default_rng(s).permutation(ytr), b) == yva).mean())
                 for s in range(N_PERM)]
         rows.append({"feature_set": name, "n_features": Xtr.shape[1],
                      "val_acc_true_labels": round(true_acc, 4),

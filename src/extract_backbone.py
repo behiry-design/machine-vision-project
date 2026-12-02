@@ -25,16 +25,10 @@ import torch
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import backbone as bb                    # noqa: E402
 from preprocessing import load_rgb       # noqa: E402
+from features_io import cpu_name                   # noqa: E402
 
 SPLITS = ("train", "val", "test")
 
-
-def cpu_name():
-    try:
-        with open("/proc/cpuinfo") as f:
-            return next(l.split(":", 1)[1].strip() for l in f if l.startswith("model name"))
-    except (OSError, StopIteration):
-        return platform.processor() or platform.machine()
 
 
 def sync(device):

@@ -6,7 +6,6 @@ extract_handcrafted.py  —  CSE480 Milestone 1, Method 1 (handcrafted descripto
 3. Saves  features/handcrafted/X_{train,val,test}.npy, y_{...}.npy,
           families.json (column range of each family) and feature_dictionary.json
 4. Saves  results/handcrafted/extraction_time.csv  (ms per image per family, memory)
-          results/handcrafted/quick_1nn_val.csv    (sanity check only, NOT Table 1.2)
 5. Saves the required figures in results/handcrafted/
 
 Usage (repo root):
@@ -27,10 +26,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import preprocessing as pp                         # noqa: E402
+import preprocessing as pp
+from features_io import cpu_name                         # noqa: E402
 import handcrafted as hc                           # noqa: E402
 from run_preprocessing import load_resized         # noqa: E402
-from probe import standardize, one_nn_predict      # noqa: E402
 
 SPLITS = ("train", "val", "test")
 
@@ -211,24 +210,9 @@ def main():
                  "ms_per_image": round(total_feat_ms, 3),
                  "memory_MB_all_splits": round(start * 4 * n_all / 2 ** 20, 2)})
     tdf = pd.DataFrame(rows)
-    tdf["hardware"] = f"{platform.processor() or platform.machine()} | {platform.system()} | Python {platform.python_version()}"
+    tdf["hardware"] = f"{cpu_name()} | {platform.system()} | Python {platform.python_version()}"
     tdf.to_csv(os.path.join(args.results_dir, "extraction_time.csv"), index=False)
     print("\n" + tdf.drop(columns="hardware").to_string(index=False))
-
-    # ---- quick sanity check: 1-NN on VAL per family (NOT the final Table 1.2)
-    print("\nQuick 1-NN VAL check (sanity only; Table 1.2 comes from the K-NN code):")
-    q = []
-    sets = {f: [f] for f in fams}
-    sets["all_handcrafted"] = fams
-    for name, fs in sets.items():
-        cols = np.concatenate([np.arange(*families[f]) for f in fs])
-        Xtr = np.concatenate([feats["train"][f] for f in fs], 1)
-        Xva = np.concatenate([feats["val"][f] for f in fs], 1)
-        a, b = standardize(Xtr, Xva)
-        acc = float((one_nn_predict(a, labels["train"], b) == labels["val"]).mean())
-        q.append({"feature_set": name, "n_features": len(cols), "val_acc_1nn": round(acc, 4)})
-        print(f"  {name:16s} {len(cols):5d} features   VAL 1-NN acc = {acc:.4f}")
-    pd.DataFrame(q).to_csv(os.path.join(args.results_dir, "quick_1nn_val.csv"), index=False)
 
     # ---- figures
     print("\nMaking figures...")

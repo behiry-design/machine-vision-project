@@ -1,0 +1,4 @@
+k,knn_K,knn_distance,val_acc,val_f1,test_acc,test_f1,selection_s,prediction_ms_per_image,memory_MB_train,n_handcrafted,n_backbone,n_bovw,prefix_of_k100,chosen,package,hardware
+20,15,cosine,0.803,0.7967,0.7959,0.7856,5.75,0.011,0.22,0,20,0,True,False,mrmr-selection 0.2.8,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3
+50,15,cosine,0.8628,0.8587,0.8615,0.857,9.69,0.012,0.56,0,50,0,True,False,mrmr-selection 0.2.8,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3
+100,15,cosine,0.8967,0.8948,0.8779,0.8743,18.98,0.012,1.12,0,100,0,True,True,mrmr-selection 0.2.8,CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3

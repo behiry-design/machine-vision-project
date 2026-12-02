@@ -1,9 +1,9 @@
 step,n_features,ms_per_image,memory_MB_all_splits,hardware
-resize,,1.528,,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
-preprocess,,3.659,,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
-color,90,2.512,2.52,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
-lbp,170,0.885,4.77,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
-glcm,60,1.778,1.68,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
-hog,1764,0.611,49.45,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
-pooled_hog,144,0.814,4.04,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
-TOTAL (all handcrafted),2228,11.787,62.46,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows | Python 3.14.0"
+resize,,0.443,,13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3
+preprocess,,1.674,,13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3
+color,90,1.091,2.52,13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3
+lbp,170,0.319,4.77,13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3
+glcm,60,0.563,1.68,13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3
+hog,1764,0.282,49.45,13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3
+pooled_hog,144,0.345,4.04,13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3
+TOTAL (all handcrafted),2228,4.717,62.46,13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3

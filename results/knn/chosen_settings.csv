@@ -1,9 +1,10 @@
 feature_set,K,distance,val_acc
 color,3,cosine,0.1019
-lbp,15,cosine,0.1087
+lbp,15,cosine,0.1073
 glcm,15,cosine,0.0679
 hog,15,cosine,0.1182
 pooled_hog,3,cosine,0.0978
 all_handcrafted,15,cosine,0.1372
 backbone,3,cosine,0.9185
 bovw,15,cosine,0.106
+all,15,cosine,0.7106

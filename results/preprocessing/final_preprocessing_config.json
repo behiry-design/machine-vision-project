@@ -18,5 +18,5 @@
   "classifier": "1-NN, Euclidean, features standardised with TRAIN statistics",
   "n_train": 2944,
   "n_val": 736,
-  "hardware": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel | Windows 11 | Python 3.14.0"
+  "hardware": "13th Gen Intel(R) Core(TM) i7-13650HX | Linux 7.0.0-44-generic | Python 3.12.3"
 }

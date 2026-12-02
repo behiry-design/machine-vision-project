@@ -1,0 +1,17 @@
+component,setting,device,extraction_ms_per_image,one_off_s,prediction_ms_per_image,memory_MB,memory_scope,hardware
+extraction,Method 1 handcrafted (2228 features),cpu,4.717,,,62.46,"feature matrix, all 3 splits",13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3
+extraction,Method 2 DeiT-S backbone (384 features),cuda,3.125,,,10.77,"feature matrix, all 3 splits",CPU 13th Gen Intel(R) Core(TM) i7-13650HX | GPU NVIDIA GeForce RTX 5070 Laptop GPU | Linux | Python 3.12.3 | torch 2.14.1+cu130
+extraction,Method 2 DeiT-S backbone (384 features),cpu,20.235,,,10.77,"feature matrix, all 3 splits",CPU 13th Gen Intel(R) Core(TM) i7-13650HX | GPU NVIDIA GeForce RTX 5070 Laptop GPU | Linux | Python 3.12.3 | torch 2.14.1+cu130
+extraction,"Method 3 BoVW (100 words), one-off = k-means fit",cpu,3.994,71.0,,2.8,"feature matrix, all 3 splits",CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3 | opencv 5.1.0
+mRMR,"k=20 on ALL, then K-NN K=15 cosine",cpu,,5.75,0.011,0.22,TRAIN matrix (selected columns),CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3
+mRMR,"k=50 on ALL, then K-NN K=15 cosine",cpu,,9.69,0.012,0.56,TRAIN matrix (selected columns),CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3
+mRMR,"k=100 on ALL, then K-NN K=15 cosine",cpu,,18.98,0.012,1.12,TRAIN matrix (selected columns),CPU 13th Gen Intel(R) Core(TM) i7-13650HX | Linux | Python 3.12.3
+K-NN,K=1 euclidean on ALL (2712 features),cpu,,,0.0454,30.46,TRAIN matrix,13th Gen Intel(R) Core(TM) i7-13650HX | Linux 7.0.0-44-generic | Python 3.12.3
+K-NN,K=3 euclidean on ALL (2712 features),cpu,,,0.0551,30.46,TRAIN matrix,13th Gen Intel(R) Core(TM) i7-13650HX | Linux 7.0.0-44-generic | Python 3.12.3
+K-NN,K=3 cosine on ALL (2712 features),cpu,,,0.0677,30.46,TRAIN matrix,13th Gen Intel(R) Core(TM) i7-13650HX | Linux 7.0.0-44-generic | Python 3.12.3
+K-NN,K=5 euclidean on ALL (2712 features),cpu,,,0.0549,30.46,TRAIN matrix,13th Gen Intel(R) Core(TM) i7-13650HX | Linux 7.0.0-44-generic | Python 3.12.3
+K-NN,K=5 cosine on ALL (2712 features),cpu,,,0.0681,30.46,TRAIN matrix,13th Gen Intel(R) Core(TM) i7-13650HX | Linux 7.0.0-44-generic | Python 3.12.3
+K-NN,K=9 euclidean on ALL (2712 features),cpu,,,0.0551,30.46,TRAIN matrix,13th Gen Intel(R) Core(TM) i7-13650HX | Linux 7.0.0-44-generic | Python 3.12.3
+K-NN,K=9 cosine on ALL (2712 features),cpu,,,0.0682,30.46,TRAIN matrix,13th Gen Intel(R) Core(TM) i7-13650HX | Linux 7.0.0-44-generic | Python 3.12.3
+K-NN,K=15 euclidean on ALL (2712 features),cpu,,,0.0552,30.46,TRAIN matrix,13th Gen Intel(R) Core(TM) i7-13650HX | Linux 7.0.0-44-generic | Python 3.12.3
+K-NN,K=15 cosine on ALL (2712 features),cpu,,,0.0683,30.46,TRAIN matrix,13th Gen Intel(R) Core(TM) i7-13650HX | Linux 7.0.0-44-generic | Python 3.12.3
