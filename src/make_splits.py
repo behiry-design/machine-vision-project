@@ -40,8 +40,10 @@ def read_official_list(path):
 
 
 def add_paths(df, data_dir):
-    df["image_path"] = df["image"].apply(lambda n: os.path.join("images", n + ".jpg"))
-    df["mask_path"] = df["image"].apply(lambda n: os.path.join("annotations", "trimaps", n + ".png"))
+    # Forward slashes on every OS: they work on Windows, Linux and macOS alike,
+    # whereas os.path.join would write backslashes on Windows that break elsewhere.
+    df["image_path"] = df["image"].apply(lambda n: f"images/{n}.jpg")
+    df["mask_path"] = df["image"].apply(lambda n: f"annotations/trimaps/{n}.png")
     # sanity check: every file must exist
     missing = [p for p in df["image_path"] if not os.path.exists(os.path.join(data_dir, p))]
     if missing:
