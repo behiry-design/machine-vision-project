@@ -1,20 +1,8 @@
 {
  "method": "bovw",
  "n_features": 100,
- "preprocessing": {
-  "size": 224,
-  "interpolation": "bicubic",
-  "aspect_ratio_kept": false,
-  "color": "greyscale (cv2 RGB2GRAY)",
-  "source_images": "original (not the Method 1 64x64 preprocessing)"
- },
  "sift": "cv2.SIFT_create() defaults, opencv 5.1.0",
- "vocabulary": {
-  "k": 100,
-  "chosen_on": "1-NN VAL accuracy (Euclidean, TRAIN-standardised) from {100, 200, 500}",
-  "kmeans": "scikit-learn KMeans, k-means++, n_init=1, max_iter=1000, seed 42, single thread",
-  "fit_on": "545461 TRAIN descriptors, <= 200 per image"
- },
+ "vocabulary": "k-means (scikit-learn, k-means++, seed 42, 1 thread) on 545461 TRAIN descriptors; k=100 chosen on VAL from [100, 200, 500]",
  "families": {
   "bovw": [
    0,
