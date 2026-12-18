@@ -1,0 +1,7 @@
+a,b,right_only_this,right_only_other,mcnemar_p
+convnext_t,resnet50,110,80,0.0351
+convnext_t,vit_b16,98,106,0.624
+convnext_t,vit_b16_tuned,94,100,0.72
+resnet50,vit_b16,98,136,0.0154
+resnet50,vit_b16_tuned,89,125,0.0165
+vit_b16,vit_b16_tuned,76,74,0.935

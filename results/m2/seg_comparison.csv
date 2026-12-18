@@ -1,0 +1,2 @@
+n_images,unet_test_miou_same_images,unet_dataset_iou,maskrcnn_dataset_iou,unet_mean_iou,maskrcnn_mean_iou,unet_median_iou,maskrcnn_median_iou,mean_difference_maskrcnn_minus_unet,maskrcnn_wins_share,maskrcnn_empty_predictions
+3662,0.8094,0.8873,0.8785,0.8727,0.8647,0.8984,0.8854,-0.008,0.302,0

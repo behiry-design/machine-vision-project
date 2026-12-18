@@ -1,0 +1,4 @@
+lr,best_epoch,val_miou,val_loss,train_time_s,chosen,val_iou_pet,val_iou_background,val_iou_border,val_pixel_acc,test_iou_pet,test_iou_background,test_iou_border,test_miou,test_pixel_acc,params_M,size_MB,infer_ms_per_img_b32,hardware
+0.0001,14,0.8126,0.1613,511.2,False,,,,,,,,,,,,,13th Gen Intel(R) Core(TM) i7-13650HX | NVIDIA GeForce RTX 5070 Laptop GPU | torch 2.14.1+cu130
+0.0003,24,0.8133,0.1763,511.1,True,0.8975,0.9478,0.5946,0.9402,0.8848,0.9388,0.5999,0.8078,0.9341,24.44,93.3,1.452,13th Gen Intel(R) Core(TM) i7-13650HX | NVIDIA GeForce RTX 5070 Laptop GPU | torch 2.14.1+cu130
+0.001,28,0.801,0.189,511.1,False,,,,,,,,,,,,,13th Gen Intel(R) Core(TM) i7-13650HX | NVIDIA GeForce RTX 5070 Laptop GPU | torch 2.14.1+cu130
