@@ -1,0 +1,6 @@
+model,params_M,ms_per_image,test_acc,test_f1,right_only_this,right_only_other,mcnemar_p
+convnext_t,27.85,2.551,0.9313,0.9297,253,111,7.08e-14
+resnet50,23.58,2.491,0.9231,0.9211,242,130,6.72e-09
+vit_b16,85.83,3.42,0.9335,0.9322,258,108,2.77e-15
+vit_b16_tuned,85.83,3.42,0.933,0.9311,249,101,1.47e-15
+m1_knn,21.67,3.142,0.8926,0.8906,,,

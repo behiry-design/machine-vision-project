@@ -1,0 +1,9 @@
+true,predicted,m1_count,m2_count
+Ragdoll,Birman,27,10
+Abyssinian,Bengal,23,2
+staffordshire_bull_terrier,american_pit_bull_terrier,19,8
+american_pit_bull_terrier,staffordshire_bull_terrier,16,35
+British_Shorthair,Russian_Blue,15,2
+Bengal,Egyptian_Mau,14,0
+Russian_Blue,British_Shorthair,14,5
+Russian_Blue,Bombay,14,8
